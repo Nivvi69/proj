@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<head>
+	<title>Login page</title>
+	<style>
+		body
+		{
+			background-color:#141e40;
+		}
+		.login-box
+		{
+			position:absolute;
+			top:50%;
+			left:50%;
+			width:300px;
+			padding:40px;
+			transform:translate(-50%,-50%);
+			background-color:black;
+			border-radius:10px;
+		}
+		h2
+		{	
+			color:white;
+			text-align:center;
+		}
+		.user-box
+		{
+			position:relative;
+		}	
+		.user-box input
+		{
+			width:100%;
+			padding:10px;
+			color:white;
+			margin-bottom:30px;
+			border:none;
+			border-bottom:1px solid white;
+			outline:none;
+			background:transparent;
+		}
+		.user-box label
+		{
+			position:absolute;
+			top:0;
+			padding:10px;
+			color:white;
+			pointer-events:none;
+			transition:.5s;
+		}
+		.user-box input:focus~label,
+		.user-box input:valid~label
+		{
+			top:-20px;
+			color:#03e9f4;
+		}
+		.login-box form a
+		{
+			display:inline-block;
+			padding:10px;
+			color:#03e9f4;
+			text-decoration:none;
+		}
+		.login-box a:hover
+		{
+			background:#03e9f4;
+			color:white;
+			border-radius:5px;
+			box-shadow:0 0 15px #03e9f4,
+				0 0 25px #03e9f4,
+				0 0 50px #03e9f4,
+				0 0 100px #03e9f4;
+		}
+	</style>	
+</head>
+<body>
+	<div class="login-box">
+		<h2>Login</h2>
+		<form>
+			<div class="user-box">
+				<input type="text" required>
+				<label>Username</label>
+			</div>
+			<div class="user-box">
+				<input type="password" required>
+				<label>Password</label>
+			</div>
+			<a href=" ">SUBMIT</a>
+		</form>
+	</div>
+</body>
+</html>
